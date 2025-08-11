@@ -30,8 +30,7 @@ Below are my project repositories for each module or task from the course, along
 | **Task 2 — Intro to Rust Language ** | [🔗 Repo Link](#) | Introduction to the Rust Programming Language, covering core Rust concepts and components such as **structs**, **enums**, **traits**, and **error handling**, implementing these into geometric shapes with validation and trait implementations, then building a calculator with arithmetic operations and history tracking. The calculator includes overflow and underflow handling, which is important in blockchain programming. |
 | **Task 3 — On-Chain Vault Program** | [🔗 Repo Link](#) | Implementation of a Solana vault program with `deposit`, `withdraw`, and `toggle_lock` instructions, focusing Solana concepts, and security from including **Program Derived Addresses (PDAs)**, **Cross-Program Invocations (CPIs)**, **account validation**, and **state management**. |
 | **Task 4 — decentralized Twitter-like program** | [🔗 Repo Link](#) | Implementing a **decentralized Twitter-like program** that allows users to create tweets, add reactions (likes/dislikes), comment on tweets, and remove their own reactions and comments. |
-| **Task 5 — Pending** |
-
+| **Task 5 — Unknown yet**  | [🔗 Repo Link](#) | Pending completion of Task 4 |
 | **Bonus — Pinocchio Library** | [🔗 Repo Link](#) | Writing zero-copy, dependency-free Solana programs with Pinocchio. |
 
 ---
